@@ -24,7 +24,7 @@ Currently, YSA-Go is installed by building from source:
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/ysago/ysa-go.git
+    git clone https://github.com/septiandk/ysa-go.git
     cd ysa-go
     ```
 

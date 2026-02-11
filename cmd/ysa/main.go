@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/ysago/ysa-go/internal/cli"
+	"github.com/septiandk/ysa-go/internal/cli"
 )
 
 func main() {

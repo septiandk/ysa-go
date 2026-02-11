@@ -5,7 +5,7 @@ import (
 	"fmt"
 
 	"github.com/jackc/pgx/v5/pgxpool"
-	"github.com/ysago/ysa-go/internal/config"
+	"github.com/septiandk/ysa-go/internal/config"
 )
 
 // NewDBPool creates a PostgreSQL connection pool

@@ -2,7 +2,7 @@ package module
 
 import (
 	"github.com/gofiber/fiber/v2"
-	"github.com/ysago/ysa-go/internal/types"
+	"github.com/septiandk/ysa-go/internal/types"
 )
 
 // Module defines the interface that all YSA modules must implement

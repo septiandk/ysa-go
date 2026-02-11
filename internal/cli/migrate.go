@@ -6,9 +6,9 @@ import (
 	"log"
 
 	"github.com/spf13/cobra"
-	"github.com/ysago/ysa-go/internal/config"
-	"github.com/ysago/ysa-go/internal/database"
-	"github.com/ysago/ysa-go/internal/migration"
+	"github.com/septiandk/ysa-go/internal/config"
+	"github.com/septiandk/ysa-go/internal/database"
+	"github.com/septiandk/ysa-go/internal/migration"
 )
 
 var migrateCmd = &cobra.Command{

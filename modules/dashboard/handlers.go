@@ -9,8 +9,8 @@ import (
 	"github.com/gofiber/fiber/v2"
 	"github.com/google/uuid"
 	"github.com/jackc/pgx/v5"
-	"github.com/ysago/ysa-go/modules/auth"
-	"github.com/ysago/ysa-go/web"
+	"github.com/septiandk/ysa-go/modules/auth"
+	"github.com/septiandk/ysa-go/web"
 	"golang.org/x/crypto/bcrypt"
 )
 

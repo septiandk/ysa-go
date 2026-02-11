@@ -1,4 +1,4 @@
-module github.com/ysago/ysa-go
+module github.com/septiandk/ysa-go
 
 go 1.24.3
 

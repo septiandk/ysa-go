@@ -5,7 +5,7 @@ import (
 	"log"
 
 	"github.com/spf13/cobra"
-	"github.com/ysago/ysa-go/internal/tls"
+	"github.com/septiandk/ysa-go/internal/tls"
 )
 
 var httpsGenerateCmd = &cobra.Command{

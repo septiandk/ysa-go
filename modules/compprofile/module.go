@@ -2,8 +2,8 @@ package compprofile
 
 import (
 	"github.com/gofiber/fiber/v2"
-	"github.com/ysago/ysa-go/internal/types"
-	"github.com/ysago/ysa-go/modules/auth"
+	"github.com/septiandk/ysa-go/internal/types"
+	"github.com/septiandk/ysa-go/modules/auth"
 )
 
 type CompProfileModule struct{}

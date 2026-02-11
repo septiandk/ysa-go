@@ -9,7 +9,7 @@ import (
 	"syscall"
 
 	"github.com/gofiber/fiber/v2"
-	"github.com/ysago/ysa-go/internal/config"
+	"github.com/septiandk/ysa-go/internal/config"
 )
 
 // StartServer starts the Fiber server with HTTP or HTTPS

@@ -10,7 +10,7 @@ import (
 	"text/template"
 
 	"github.com/spf13/cobra"
-	"github.com/ysago/ysa-go/templates"
+	"github.com/septiandk/ysa-go/templates"
 )
 
 var newCmd = &cobra.Command{

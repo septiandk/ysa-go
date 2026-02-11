@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 
 	"github.com/spf13/cobra"
-	"github.com/ysago/ysa-go/internal/module"
+	"github.com/septiandk/ysa-go/internal/module"
 )
 
 var moduleAddCmd = &cobra.Command{

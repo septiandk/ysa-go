@@ -2,7 +2,7 @@ package types
 
 import (
 	"github.com/jackc/pgx/v5/pgxpool"
-	"github.com/ysago/ysa-go/internal/config"
+	"github.com/septiandk/ysa-go/internal/config"
 )
 
 // Dependencies holds shared dependencies injected into modules

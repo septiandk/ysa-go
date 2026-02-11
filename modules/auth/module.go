@@ -2,7 +2,7 @@ package auth
 
 import (
 	"github.com/gofiber/fiber/v2"
-	"github.com/ysago/ysa-go/internal/types"
+	"github.com/septiandk/ysa-go/internal/types"
 )
 
 // AuthModule implements the Module interface

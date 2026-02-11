@@ -9,11 +9,11 @@ import (
 	"github.com/gofiber/fiber/v2"
 	"github.com/gofiber/fiber/v2/middleware/filesystem"
 	"github.com/jackc/pgx/v5/pgxpool"
-	"github.com/ysago/ysa-go/internal/config"
-	"github.com/ysago/ysa-go/internal/database"
-	"github.com/ysago/ysa-go/internal/module"
-	"github.com/ysago/ysa-go/internal/types"
-	"github.com/ysago/ysa-go/web"
+	"github.com/septiandk/ysa-go/internal/config"
+	"github.com/septiandk/ysa-go/internal/database"
+	"github.com/septiandk/ysa-go/internal/module"
+	"github.com/septiandk/ysa-go/internal/types"
+	"github.com/septiandk/ysa-go/web"
 )
 
 // App is the main application container

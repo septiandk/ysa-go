@@ -9,7 +9,7 @@ import (
 
 	"github.com/gofiber/fiber/v2"
 	"github.com/google/uuid"
-	"github.com/ysago/ysa-go/web"
+	"github.com/septiandk/ysa-go/web"
 )
 
 // Handlers holds auth HTTP handlers

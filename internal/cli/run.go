@@ -5,11 +5,11 @@ import (
 	"log"
 
 	"github.com/spf13/cobra"
-	"github.com/ysago/ysa-go/internal/config"
-	"github.com/ysago/ysa-go/internal/core"
-	"github.com/ysago/ysa-go/modules/auth"
-	"github.com/ysago/ysa-go/modules/compprofile"
-	"github.com/ysago/ysa-go/modules/dashboard"
+	"github.com/septiandk/ysa-go/internal/config"
+	"github.com/septiandk/ysa-go/internal/core"
+	"github.com/septiandk/ysa-go/modules/auth"
+	"github.com/septiandk/ysa-go/modules/compprofile"
+	"github.com/septiandk/ysa-go/modules/dashboard"
 )
 
 var runCmd = &cobra.Command{
