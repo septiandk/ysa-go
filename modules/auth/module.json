@@ -1,0 +1,7 @@
+{
+  "name": "ysa-auth",
+  "version": "1.0.0",
+  "description": "Authentication module with JWT and RBAC",
+  "dependencies": [],
+  "priority": 10
+}

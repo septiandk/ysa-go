@@ -1,0 +1,18 @@
+<h1>Dashboard</h1>
+<div class="stats-grid">
+    <div class="stat-card">
+        <div class="stat-number">{{.UsersCount}}</div>
+        <div class="stat-label">Users</div>
+        <a href="/dashboard/users" class="stat-link">Manage →</a>
+    </div>
+    <div class="stat-card">
+        <div class="stat-number">{{.RolesCount}}</div>
+        <div class="stat-label">Roles</div>
+        <a href="/dashboard/roles" class="stat-link">Manage →</a>
+    </div>
+    <div class="stat-card">
+        <div class="stat-number">{{.PermsCount}}</div>
+        <div class="stat-label">Permissions</div>
+        <a href="/dashboard/permissions" class="stat-link">Manage →</a>
+    </div>
+</div>

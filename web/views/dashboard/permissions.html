@@ -1,0 +1,46 @@
+<h1>Permission Management</h1>
+
+<details class="create-form">
+    <summary class="btn btn-primary">+ Add Permission</summary>
+    <form method="POST" action="/dashboard/permissions/create" class="inline-form">
+        <input type="text" name="name" placeholder="Permission name (e.g. users.view)" required>
+        <input type="text" name="description" placeholder="Description">
+        <button type="submit" class="btn btn-primary">Create</button>
+    </form>
+</details>
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Created</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{range .Permissions}}
+        <tr>
+            <td><code>{{.Name}}</code></td>
+            <td>{{.Description}}</td>
+            <td>{{.CreatedAt.Format "2006-01-02"}}</td>
+            <td class="actions">
+                <details class="action-dropdown">
+                    <summary class="btn btn-sm btn-secondary">Edit</summary>
+                    <div class="dropdown-content">
+                        <form method="POST" action="/dashboard/permissions/{{.ID}}/update">
+                            <input type="text" name="name" value="{{.Name}}">
+                            <input type="text" name="description" value="{{.Description}}">
+                            <button type="submit" class="btn btn-sm btn-primary">Save</button>
+                        </form>
+                    </div>
+                </details>
+                <form method="POST" action="/dashboard/permissions/{{.ID}}/delete" class="inline"
+                    onsubmit="return confirm('Delete this permission?')">
+                    <button type="submit" class="btn btn-sm btn-danger">Delete</button>
+                </form>
+            </td>
+        </tr>
+        {{end}}
+    </tbody>
+</table>

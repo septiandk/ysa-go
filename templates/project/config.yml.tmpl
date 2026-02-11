@@ -1,0 +1,27 @@
+app:
+  name: "{{ .Name }}"
+  env: "development"
+  debug: true
+
+server:
+  host: "0.0.0.0"
+  port: 3000
+
+database:
+  host: "${YSA_DB_HOST}"
+  port: ${YSA_DB_PORT}
+  user: "${YSA_DB_USER}"
+  password: "${YSA_DB_PASSWORD}"
+  name: "${YSA_DB_NAME}"
+  sslmode: "disable"
+  max_conns: 10
+
+auth:
+  jwt_secret: "${YSA_JWT_SECRET}"
+  jwt_expiry: "24h"
+  bcrypt_cost: 10
+
+tls:
+  enabled: false
+  cert_file: "certs/server.crt"
+  key_file: "certs/server.key"

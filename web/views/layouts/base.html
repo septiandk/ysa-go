@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{.Title}} — YSA</title>
+    <link rel="stylesheet" href="/static/css/app.css">
+</head>
+
+<body>
+    <div class="layout">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h2>YSA</h2>
+                <small>Yet Simple Application</small>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/dashboard" class="{{if eq .Active " dashboard"}}active{{end}}">Dashboard</a></li>
+                <li><a href="/dashboard/users" class="{{if eq .Active " users"}}active{{end}}">Users</a></li>
+                <li><a href="/dashboard/roles" class="{{if eq .Active " roles"}}active{{end}}">Roles</a></li>
+                <li><a href="/dashboard/permissions" class="{{if eq .Active "
+                        permissions"}}active{{end}}">Permissions</a></li>
+                <li><a href="/dashboard/company" class="{{if eq .Active " company"}}active{{end}}">Company</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                {{if .User}}<div class="user-info">{{.User.Name}}</div>{{end}}
+                <form action="/logout" method="POST">
+                    <button type="submit" class="btn btn-sm btn-secondary">Logout</button>
+                </form>
+            </div>
+        </nav>
+        <main class="content">
+            {{if .Flash}}<div class="flash flash-success">{{.Flash}}</div>{{end}}
+            {{if .Error}}<div class="flash flash-error">{{.Error}}</div>{{end}}
+            {{.Content}}
+        </main>
+    </div>
+    <script src="/static/js/app.js"></script>
+</body>
+
+</html>

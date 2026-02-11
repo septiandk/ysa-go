@@ -1,0 +1,9 @@
+{
+    "name": "ysa-comp-profile",
+    "version": "1.0.0",
+    "description": "Company profile and branding module",
+    "dependencies": [
+        "ysa-auth"
+    ],
+    "priority": 30
+}

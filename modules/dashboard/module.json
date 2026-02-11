@@ -1,0 +1,9 @@
+{
+    "name": "ysa-dashboard",
+    "version": "1.0.0",
+    "description": "Admin dashboard for user/role management",
+    "dependencies": [
+        "ysa-auth"
+    ],
+    "priority": 20
+}

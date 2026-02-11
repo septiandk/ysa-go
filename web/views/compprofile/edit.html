@@ -1,0 +1,62 @@
+<h1>Company Profile</h1>
+
+<form method="POST" action="/dashboard/company/save" class="profile-form">
+    <div class="form-section">
+        <h3>Basic Info</h3>
+        <div class="form-group">
+            <label for="name">Company Name</label>
+            <input type="text" id="name" name="name" value="{{if .Profile}}{{.Profile.Name}}{{end}}" required>
+        </div>
+        <div class="form-group">
+            <label for="description">Description</label>
+            <textarea id="description" name="description"
+                rows="3">{{if .Profile}}{{.Profile.Description}}{{end}}</textarea>
+        </div>
+    </div>
+
+    <div class="form-section">
+        <h3>Contact</h3>
+        <div class="form-row">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" value="{{if .Profile}}{{.Profile.Email}}{{end}}">
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="text" id="phone" name="phone" value="{{if .Profile}}{{.Profile.Phone}}{{end}}">
+            </div>
+        </div>
+        <div class="form-group">
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="2">{{if .Profile}}{{.Profile.Address}}{{end}}</textarea>
+        </div>
+        <div class="form-group">
+            <label for="website">Website</label>
+            <input type="url" id="website" name="website" value="{{if .Profile}}{{.Profile.Website}}{{end}}"
+                placeholder="https://example.com">
+        </div>
+    </div>
+
+    <div class="form-section">
+        <h3>Branding</h3>
+        <div class="form-group">
+            <label for="logo_url">Logo URL</label>
+            <input type="url" id="logo_url" name="logo_url" value="{{if .Profile}}{{.Profile.LogoURL}}{{end}}"
+                placeholder="https://example.com/logo.png">
+        </div>
+        <div class="form-row">
+            <div class="form-group">
+                <label for="primary_color">Primary Color</label>
+                <input type="color" id="primary_color" name="primary_color"
+                    value="{{if .Profile}}{{.Profile.PrimaryColor}}{{end}}">
+            </div>
+            <div class="form-group">
+                <label for="secondary_color">Secondary Color</label>
+                <input type="color" id="secondary_color" name="secondary_color"
+                    value="{{if .Profile}}{{.Profile.SecondaryColor}}{{end}}">
+            </div>
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save Profile</button>
+</form>

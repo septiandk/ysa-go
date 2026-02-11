@@ -1,0 +1,54 @@
+<h1>User Management</h1>
+
+<details class="create-form">
+    <summary class="btn btn-primary">+ Add User</summary>
+    <form method="POST" action="/dashboard/users/create" class="inline-form">
+        <input type="text" name="name" placeholder="Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="password" name="password" placeholder="Password" required minlength="6">
+        <button type="submit" class="btn btn-primary">Create</button>
+    </form>
+</details>
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Active</th>
+            <th>Roles</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{range .Users}}
+        <tr>
+            <td>{{.Name}}</td>
+            <td>{{.Email}}</td>
+            <td>{{if .IsActive}}Yes{{else}}No{{end}}</td>
+            <td>
+                {{range .Roles}}<span class="badge">{{.Name}}</span> {{end}}
+            </td>
+            <td class="actions">
+                <details class="action-dropdown">
+                    <summary class="btn btn-sm btn-secondary">Edit</summary>
+                    <div class="dropdown-content">
+                        <form method="POST" action="/dashboard/users/{{.ID}}/update">
+                            <input type="text" name="name" value="{{.Name}}" placeholder="Name">
+                            <input type="email" name="email" value="{{.Email}}" placeholder="Email">
+                            <input type="password" name="password" placeholder="New password (optional)">
+                            <label><input type="checkbox" name="is_active" {{if .IsActive}}checked{{end}}>
+                                Active</label>
+                            <button type="submit" class="btn btn-sm btn-primary">Save</button>
+                        </form>
+                    </div>
+                </details>
+                <form method="POST" action="/dashboard/users/{{.ID}}/delete" class="inline"
+                    onsubmit="return confirm('Delete this user?')">
+                    <button type="submit" class="btn btn-sm btn-danger">Delete</button>
+                </form>
+            </td>
+        </tr>
+        {{end}}
+    </tbody>
+</table>

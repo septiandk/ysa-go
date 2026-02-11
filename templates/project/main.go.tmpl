@@ -1,0 +1,41 @@
+package main
+
+import (
+	"fmt"
+	"log"
+	"os"
+
+	"github.com/ysago/ysa-go/internal/config"
+	"github.com/ysago/ysa-go/internal/core"
+	"github.com/ysago/ysa-go/modules/auth"
+	"github.com/ysago/ysa-go/modules/compprofile"
+	"github.com/ysago/ysa-go/modules/dashboard"
+)
+
+func main() {
+	// Load configuration
+	cfg, err := config.LoadConfig("config.yml")
+	if err != nil {
+		log.Fatalf("Failed to load config: %v", err)
+	}
+
+	// Initialize application
+	app, err := core.NewApp(cfg)
+	if err != nil {
+		log.Fatalf("Failed to initialize app: %v", err)
+	}
+	defer app.Close()
+
+	// Register modules
+	// By default, we include the core modules.
+	app.RegisterModule(auth.New())
+	app.RegisterModule(dashboard.New())
+	app.RegisterModule(compprofile.New())
+
+	// Start server
+	log.Println("Starting {{ .Name }}...")
+	if err := app.Start(); err != nil {
+		fmt.Fprintf(os.Stderr, "Server error: %v\n", err)
+		os.Exit(1)
+	}
+}
